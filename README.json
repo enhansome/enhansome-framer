@@ -19,7 +19,7 @@
             "open_issues": 13,
             "owner": "k-vyn",
             "repo": "framer-ios-kit",
-            "stars": 513,
+            "stars": 507,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:55.833Z"
@@ -61,7 +61,7 @@
             "open_issues": 0,
             "owner": "facebookarchive",
             "repo": "shortcuts-for-framer",
-            "stars": 407,
+            "stars": 406,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:55.833Z"
@@ -82,7 +82,7 @@
             "open_issues": 0,
             "owner": "ajimix",
             "repo": "Input-Framer",
-            "stars": 339,
+            "stars": 338,
             "topics": [
               "coffeescript",
               "framer",
@@ -109,7 +109,7 @@
             "open_issues": 8,
             "owner": "k-vyn",
             "repo": "framer-material-kit",
-            "stars": 264,
+            "stars": 263,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:55.833Z"
@@ -382,7 +382,7 @@
             "open_issues": 1,
             "owner": "joshmtucker",
             "repo": "OrientationEvents",
-            "stars": 102,
+            "stars": 101,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:55.833Z"
@@ -424,7 +424,7 @@
             "open_issues": 0,
             "owner": "petterheterjag",
             "repo": "TabBarModule",
-            "stars": 90,
+            "stars": 89,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:55.833Z"
@@ -1939,7 +1939,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:46:07.383Z",
+    "last_updated": "2026-11-28T22:15:22.032Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to Framer prototyping tool",
@@ -1951,7 +1951,7 @@
       "open_issues": 4,
       "owner": "podo",
       "repo": "awesome-framer",
-      "stars": 622,
+      "stars": 621,
       "topics": [
         "autocode",
         "awesome",

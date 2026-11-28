@@ -90,11 +90,11 @@
 
 ## Modules
 
-* [iOS Kit for FramerJS](https://github.com/k-vyn/framer-ios-kit) ⭐ 513 | 🐛 13 | 🌐 JavaScript | 📅 2017-02-14 - Make prototyping for iOS fast and easy without compromising the quality or customization.
+* [iOS Kit for FramerJS](https://github.com/k-vyn/framer-ios-kit) ⭐ 507 | 🐛 13 | 🌐 JavaScript | 📅 2017-02-14 - Make prototyping for iOS fast and easy without compromising the quality or customization.
 * [ViewController-for-Framer](https://github.com/awt2542/ViewController-for-Framer) ⭐ 408 | 🐛 8 | 🌐 CoffeeScript | 📅 2019-07-14 - Module for Framer helps you create multi step user flows with pre-made transitions like "fade in", "zoom in" and "slide in".
 * [shortcuts-for-framer](https://github.com/facebook/shortcuts-for-framer) ⚠️ Archived - Collection of useful functions to make mobile prototyping with Framer easier.
-* [Input-Framer](https://github.com/ajimix/Input-Framer) ⭐ 339 | 🐛 0 | 🌐 CoffeeScript | 📅 2019-01-01 - Framer module to easily turn your designs inputs into real inputs.
-* [Material Kit for FramerJS](https://github.com/k-vyn/framer-material-kit) ⭐ 264 | 🐛 8 | 🌐 JavaScript | 📅 2017-10-30 - Make prototyping with Material Design fast and easy without compromising the quality or customization.
+* [Input-Framer](https://github.com/ajimix/Input-Framer) ⭐ 338 | 🐛 0 | 🌐 CoffeeScript | 📅 2019-01-01 - Framer module to easily turn your designs inputs into real inputs.
+* [Material Kit for FramerJS](https://github.com/k-vyn/framer-material-kit) ⭐ 263 | 🐛 8 | 🌐 JavaScript | 📅 2017-10-30 - Make prototyping with Material Design fast and easy without compromising the quality or customization.
 * [textLayer-for-Framer](https://github.com/awt2542/textLayer-for-Framer) ⭐ 255 | 🐛 13 | 🌐 CoffeeScript | 📅 2019-04-06 - Framer module that simplifies the process of adding text to your prototypes.
 * [framer-Firebase](https://github.com/marckrenn/framer-Firebase) ⭐ 229 | 🐛 0 | 🌐 CoffeeScript | 📅 2018-05-02 - The Firebase module allows your Framer prototype to load, save and sync data effortlessly between multiple sessions and devices.
 * [framer-viewNavigationController](https://github.com/chriscamargo/framer-viewNavigationController) ⭐ 214 | 🐛 3 | 🌐 CoffeeScript | 📅 2016-10-27 - Simple controller for FramerJS that allows you to transition between views with just a couple lines of code.
@@ -107,9 +107,9 @@
 * [StickyHeaders-for-Framer](https://github.com/72/StickyHeaders-for-Framer) ⭐ 107 | 🐛 0 | 🌐 CoffeeScript | 📅 2017-08-28 - Module to create scroll components with sticky stamps in Framer.
 * [StickyHeaders-for-Framer](https://github.com/72/StickyHeaders-for-Framer) ⭐ 107 | 🐛 0 | 🌐 CoffeeScript | 📅 2017-08-28 - Module to enable sticky headers within Framer's Scroll Components.
 * [Framer Form](https://github.com/emilwidlund/framer-form) ⭐ 106 | 🐛 3 | 🌐 JavaScript | 📅 2019-07-12 - Give your Framer prototypes a third dimension.
-* [OrientationEvents](https://github.com/joshmtucker/OrientationEvents) ⭐ 102 | 🐛 1 | 🌐 CoffeeScript | 📅 2016-07-13 - Module for Framer to handle device orientation events.
+* [OrientationEvents](https://github.com/joshmtucker/OrientationEvents) ⭐ 101 | 🐛 1 | 🌐 CoffeeScript | 📅 2016-07-13 - Module for Framer to handle device orientation events.
 * [framer-flip-card-module](https://github.com/aboutjax/framer-flip-card-module) ⭐ 97 | 🐛 4 | 🌐 JavaScript | 📅 2016-06-29 - Framer module to quickly create a flip card effect with two image layers.
-* [tabBarModule](https://github.com/petterheterjag/tabBarModule) ⭐ 90 | 🐛 0 | 🌐 JavaScript | 📅 2016-01-18 - Module for Framer that replicates the iOS tab bar.
+* [tabBarModule](https://github.com/petterheterjag/tabBarModule) ⭐ 89 | 🐛 0 | 🌐 JavaScript | 📅 2016-01-18 - Module for Framer that replicates the iOS tab bar.
 * [Framer-VideoPlayer](https://github.com/stakes/Framer-VideoPlayer) ⭐ 73 | 🐛 0 | 🌐 CoffeeScript | 📅 2015-10-13 - Video player module for Framer Studio and Framer.
 * [framer-animation-collections](https://github.com/isaacw/framer-animation-collections) ⭐ 65 | 🐛 4 | 🌐 JavaScript | 📅 2018-02-28 - Framer classes for managing large sets of animations.
 * [Framer-Module-ShakeEvent](https://github.com/RayPS/Framer-Module-ShakeEvent) ⭐ 62 | 🐛 0 | 🌐 CoffeeScript | 📅 2017-08-16 - ShakeEvent Module for Framer.
@@ -212,4 +212,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
