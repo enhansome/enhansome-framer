@@ -61,7 +61,7 @@
             "open_issues": 0,
             "owner": "facebookarchive",
             "repo": "shortcuts-for-framer",
-            "stars": 406,
+            "stars": 405,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:55.833Z"
@@ -1939,7 +1939,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:12:38.965Z",
+    "last_updated": "2026-12-02T13:17:09.743Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to Framer prototyping tool",
